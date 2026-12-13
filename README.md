@@ -6,13 +6,27 @@ Databases (DBA) · Ing 1 AI & SS · ENSTA Algiers · 2026–2027
 
 | Role | Name (LAST NAME First name) | GitHub ID |
 |---|---|---|
-| Leader – requirements and EER diagram | | |
+| Leader – requirements and EER diagram | DJABER Alae Eddine | alaedjaber |
 | Relational schema and normalization | | |
 | SQL script (tables, constraints, data, views) | | |
 | Relational algebra and SQL queries | | |
 | Transaction and report (group of 5) | | |
 
-**Option:** A / B / C  **Project or subject:** …
+System Overview: MedScan AI is a database system designed to manage patients, medical staff (doctors), medical imaging scans, AI model predictions, and final physician diagnoses.
+
+Business Rules:
+
+    Each patient has a unique ID and can undergo zero or many medical scans (0..N).
+
+    Each doctor is specialized either as a radiologist or a clinician (EER Specialization: IS-A), has a unique email and license number, and can request multiple scans and issue multiple diagnoses.
+
+    Each medical scan belongs to exactly one patient, is requested by one doctor, has a unique image_path, a modality (X-Ray, MRI, CT, Ultrasound), and a status (pending, analyzed, diagnosed).
+
+    An AI model (e.g., ResNet-Chest, UNet-Brain) can produce zero or many AI predictions.
+
+    Each medical scan can be analyzed by one or more AI models, generating AI predictions with a predicted_label and a confidence_score (0–100).
+
+    Each medical scan receives at most one final diagnosis (0..1) written by a doctor, recording whether the doctor agreed with the AI (ai_agreement) and the final clinical report.
 
 ## 2. Content of the repository
 
