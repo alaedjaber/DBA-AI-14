@@ -108,8 +108,8 @@ One ZIP per group, named `GroupID_Project.zip` (e.g. `AI-03_LabelIt.zip`), conta
 
 ## 10. Progress
 
-- [ ] Group registered and repository created
-- [ ] Requirements and EER diagram
+- [*] Group registered and repository created
+- [*] Requirements and EER diagram
 - [ ] Relational schema, FDs, 3NF
 - [ ] `schema.sql` runs on an empty database
 - [ ] `data.sql` (at least 10 rows in the main tables)
