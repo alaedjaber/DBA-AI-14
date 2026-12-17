@@ -9,7 +9,7 @@ Databases (DBA) · Ing 1 AI & SS · ENSTA Algiers · 2026–2027
 | Leader – requirements and EER diagram |DJABER ALAE Eddine  | alaedjaber |
 | Relational schema and normalization | LAMMAR Mohamed Aissam |  |
 | SQL script (tables, constraints, data, views) | BAROUDI Laid |laidbaroudi |
-| Relational algebra and SQL queries |  HAMED ABDOLOUAHABE Mehdi ||
+| Relational algebra and SQL queries |  HAMED ABDOLOUAHABE Mehdi |mehdi|
 | Transaction and report (group of 5) | BOUMAAZA Amine |  |
 
 ---- change leader from aissam to djaber
