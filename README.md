@@ -6,11 +6,13 @@ Databases (DBA) · Ing 1 AI & SS · ENSTA Algiers · 2026–2027
 
 | Role | Name (LAST NAME First name) | GitHub ID |
 |---|---|---|
-| Leader – requirements and EER diagram | LAMMAR Mohamed Aissam |  |
-| Relational schema and normalization |  | BAROUDI Laid |
-| SQL script (tables, constraints, data, views) | DJABER ALAE Eddine | |
+| Leader – requirements and EER diagram |DJABER ALAE Eddine  |  |
+| Relational schema and normalization | LAMMAR Mohamed Aissam |  |
+| SQL script (tables, constraints, data, views) | BAROUDI Laid | |
 | Relational algebra and SQL queries |  HAMED ABDOLOUAHABE Mehdi ||
 | Transaction and report (group of 5) | BOUMAAZA Amine |  |
+
+---- change leader from aissam to djaber
 
 System Overview: MedScan AI is a database system designed to manage patients, medical staff (doctors), medical imaging scans, AI model predictions, and final physician diagnoses.
 
