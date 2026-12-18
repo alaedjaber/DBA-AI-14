@@ -7,7 +7,7 @@ Databases (DBA) · Ing 1 AI & SS · ENSTA Algiers · 2026–2027
 | Role | Name (LAST NAME First name) | GitHub ID |
 |---|---|---|
 | Leader – requirements and EER diagram |DJABER ALAE Eddine  | alaedjaber |
-| Relational schema and normalization | LAMMAR Mohamed Aissam |  |
+| Relational schema and normalization | LAMMAR Mohamed Aissam | 4i554M-i0 |
 | SQL script (tables, constraints, data, views) | BAROUDI Laid |laidbaroudi |
 | Relational algebra and SQL queries |  HAMED ABDOLOUAHABE Mehdi |mehdi|
 | Transaction and report (group of 5) | BOUMAAZA Amine |  |
