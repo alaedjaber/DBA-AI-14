@@ -1,4 +1,4 @@
-# DBA Mini-Project – [Group ID] – [Project title]
+# DBA Mini-Project – [Group ID] – MedScan AI]
 
 Databases (DBA) · Ing 1 AI & SS · ENSTA Algiers · 2026–2027
 
