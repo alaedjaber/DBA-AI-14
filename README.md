@@ -10,7 +10,7 @@ Databases (DBA) · Ing 1 AI & SS · ENSTA Algiers · 2026–2027
 | Relational schema and normalization | LAMMAR Mohamed Aissam | 4i554M-i0 |
 | SQL script (tables, constraints, data, views) | BAROUDI Laid |laidbaroudi |
 | Relational algebra and SQL queries |  HAMED ABDOLOUAHABE Mehdi |mehdi|
-| Transaction and report (group of 5) | BOUMAAZA Amine |  |
+| Transaction and report (group of 5) | BOUMAZA Amine | boumazaa51-max |
 
 ---- change leader from aissam to djaber
 
